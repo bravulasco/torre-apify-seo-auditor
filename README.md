@@ -3,4 +3,4 @@
 Analisa sitemaps públicos e saúde on-page (`<title>`, `<meta description>`, `<h1>`) sem scraping invasivo.
 
 ## Serviços & Implantação
-https://potentially-harold-starts-blessed.trycloudflare.com/
+Solicite integração ou automação sob medida em hermesamoraa@gmail.com
